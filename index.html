@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script src="./server.js">
+      fetch("https://helloworld1.ct.ws/sync.php", {
+        method: "GET",
+        mode: "cors",
+        cache: "no-store",
+      })
+        .then((r) => r.json())
+        .then((d) => console.log(d))
+        .catch((e) => console.error(e));
+
+    </script>
+  </body>
+</html>
